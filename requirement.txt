@@ -1,0 +1,7 @@
+pydpf
+langchain-elasticsearch
+langchain-community
+langchain-openai
+langchain-text-splitters 
+langchain-classic
+rank_bm25
